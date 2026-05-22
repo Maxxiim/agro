@@ -1,0 +1,19 @@
+:root {
+  --font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --text: #1f2937;
+  --text-muted: #6b7280;
+  --bg: #f8fafc;
+  --bg-muted: #f1f5f9;
+  --surface: #ffffff;
+  --primary: #166534;
+  --primary-dark: #14532d;
+  --accent: #eab308;
+  --accent-dark: #ca8a04;
+  --border: #e5e7eb;
+  --container-max: 1230px;
+  --container-padding: 15px;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.1);
+}

@@ -1,0 +1,100 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5.6px;
+
+  label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  input,
+  select {
+    padding: 11.2px 13.6px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font: inherit;
+    background: var(--surface);
+    color: var(--text);
+
+    &:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+      border-color: var(--primary);
+    }
+  }
+
+  textarea {
+    width: 100%;
+    max-width: 100%;
+    min-height: 96px;
+    padding: 11.2px 13.6px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font: inherit;
+    line-height: 1.5;
+    background: var(--surface);
+    color: var(--text);
+    resize: vertical;
+    overflow-x: hidden;
+    overflow-y: auto;
+    field-sizing: fixed;
+
+    &:focus {
+      outline: 2px solid var(--primary);
+      outline-offset: 1px;
+      border-color: var(--primary);
+    }
+  }
+}
+
+.error {
+  font-size: 13px;
+  color: #b91c1c;
+}
+
+.submit {
+  padding: 13.6px 20px;
+  font-weight: 700;
+  color: #fff;
+  background: var(--primary);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background 0.2s;
+
+  &:hover:not(:disabled) {
+    background: var(--primary-dark);
+  }
+
+  &:disabled {
+    opacity: 0.7;
+    cursor: wait;
+  }
+}
+
+.success {
+  padding: 20px;
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  border-radius: var(--radius);
+  color: #14532d;
+
+  p {
+    margin-top: 5.6px;
+    font-size: 15px;
+  }
+}
+
+.equipmentHint {
+  font-size: 14.4px;
+  color: var(--text-muted);
+  margin: 0 0 4px;
+}

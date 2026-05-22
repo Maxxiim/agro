@@ -1,0 +1,86 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+
+  @media (min-width: 900px) {
+    position: sticky;
+    top: 92px;
+    align-self: start;
+  }
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+
+  h2 {
+    font-size: 17.6px;
+    font-weight: 800;
+  }
+}
+
+.count {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-muted);
+  padding: 3.2px 8.8px;
+  border-radius: 999px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5.6px;
+  margin-bottom: 14.4px;
+
+  label {
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  input,
+  select {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 9.6px 12px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    font: inherit;
+    background: var(--surface);
+  }
+}
+
+.priceGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 2.4px;
+
+  .field:last-child {
+    margin-bottom: 14.4px;
+  }
+}
+
+.reset {
+  width: 100%;
+  margin-top: 8px;
+  padding: 10.4px;
+  font-weight: 600;
+  color: var(--primary);
+  background: transparent;
+  border: 1px dashed var(--primary);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+
+  &:hover {
+    background: var(--bg-muted);
+  }
+}

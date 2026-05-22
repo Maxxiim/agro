@@ -1,0 +1,28 @@
+.contactSection {
+  display: grid;
+  gap: 24px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+
+  @media (min-width: 768px) {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+.formBlock {
+  h3 {
+    margin: 0 0 8px;
+    font-size: 16.8px;
+    font-weight: 800;
+    color: var(--primary-dark);
+  }
+}
+
+.formHint {
+  margin: 0 0 16px;
+  font-size: 14.4px;
+  line-height: 1.5;
+  color: var(--text-muted);
+}

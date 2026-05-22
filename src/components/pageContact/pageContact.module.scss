@@ -1,0 +1,50 @@
+.contactBox {
+  padding: 20px 21.6px;
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+
+  h3 {
+    margin: 0 0 16px;
+    font-size: 16.8px;
+    font-weight: 800;
+    color: var(--primary-dark);
+  }
+}
+
+.contactList {
+  display: flex;
+  flex-direction: column;
+  gap: 13.6px;
+  margin: 0;
+
+  div {
+    display: grid;
+    gap: 3.2px;
+  }
+
+  dt {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+  }
+
+  dd {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.45;
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}
